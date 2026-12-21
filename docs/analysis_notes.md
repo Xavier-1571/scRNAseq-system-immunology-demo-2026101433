@@ -26,7 +26,7 @@ The input data should be stored locally in:
 
 ```text
 data/raw/filtered_feature_bc_matrix/
-```
+````
 
 ## QC parameters
 
